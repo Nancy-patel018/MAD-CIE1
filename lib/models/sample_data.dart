@@ -1,0 +1,156 @@
+import '../models/product.dart';
+import '../models/service.dart';
+
+class SampleData {
+  static final List<Product> products = [
+    Product(
+      id: '1',
+      name: 'Symply Dog Adult Chicken',
+      category: 'Dog Food',
+      price: 1.99,
+      imageUrl: 'assets/images/dog_food.png',
+      description: 'With Rice & Vegetables',
+      weight: '395g',
+      rating: 4.0,
+      reviewCount: 120,
+      composition: '73% Chicken, Rice, Vegetables, Minerals',
+    ),
+    Product(
+      id: '2',
+      name: 'Canagan Dental',
+      category: 'Dog Food',
+      price: 12.99,
+      imageUrl: 'assets/images/canagan.png',
+      description: 'Get Up To 40% OFF',
+      weight: '2kg',
+      rating: 4.5,
+      reviewCount: 89,
+    ),
+    Product(
+      id: '3',
+      name: 'Dog Treats Mix',
+      category: 'Dog Treats',
+      price: 5.99,
+      imageUrl: 'assets/images/dog_treats.png',
+      description: 'Delicious and healthy treats for your dog',
+      weight: '500g',
+      rating: 4.3,
+      reviewCount: 65,
+    ),
+    Product(
+      id: '4',
+      name: 'Cat Food Premium',
+      category: 'Cat Food',
+      price: 8.99,
+      imageUrl: 'assets/images/cat_food.png',
+      description: 'Nutritious food for healthy cats',
+      weight: '1kg',
+      rating: 4.6,
+      reviewCount: 142,
+    ),
+    Product(
+      id: '5',
+      name: 'Dog Sleeping Bed',
+      category: 'Accessories',
+      price: 29.99,
+      imageUrl: 'assets/images/dog_bed.png',
+      description: 'Comfortable sleeping bed for your pet',
+      weight: 'Medium',
+      rating: 4.7,
+      reviewCount: 98,
+    ),
+  ];
+
+  static final List<Service> services = [
+    Service(
+      id: '1',
+      name: 'Grooming & Drying',
+      description: 'Professional pet grooming services including bath, haircut, and drying',
+      imageUrl: 'assets/images/grooming.png',
+      category: 'Grooming',
+      price: 35.00,
+    ),
+    Service(
+      id: '2',
+      name: 'Dog Sitting',
+      description: 'Reliable and caring dog sitting services while you\'re away',
+      imageUrl: 'assets/images/dog_sitting.png',
+      category: 'Care',
+      price: 25.00,
+    ),
+    Service(
+      id: '3',
+      name: 'Hair Styling',
+      description: 'Expert hair styling services to keep your pet looking great',
+      imageUrl: 'assets/images/hair_styling.png',
+      category: 'Grooming',
+      price: 30.00,
+    ),
+    Service(
+      id: '4',
+      name: 'Teeth Cleaning',
+      description: 'Professional dental cleaning for healthy teeth and gums',
+      imageUrl: 'assets/images/teeth_cleaning.png',
+      category: 'Health',
+      price: 40.00,
+    ),
+    Service(
+      id: '5',
+      name: 'Nail Trimming',
+      description: 'Safe and gentle nail trimming service',
+      imageUrl: 'assets/images/nail_trimming.png',
+      category: 'Grooming',
+      price: 15.00,
+    ),
+    Service(
+      id: '6',
+      name: 'Flea Treatment',
+      description: 'Effective flea treatment and prevention',
+      imageUrl: 'assets/images/flea_treatment.png',
+      category: 'Health',
+      price: 28.00,
+    ),
+    Service(
+      id: '7',
+      name: 'Dental Hygiene Services',
+      description: 'Complete dental hygiene package for your pet',
+      imageUrl: 'assets/images/dental_service.png',
+      category: 'Health',
+      price: 45.00,
+    ),
+    Service(
+      id: '8',
+      name: 'Paw Care Services',
+      description: 'Specialized paw care and treatment services',
+      imageUrl: 'assets/images/paw_care.png',
+      category: 'Care',
+      price: 20.00,
+    ),
+    Service(
+      id: '9',
+      name: 'Flea Control Solutions',
+      description: 'Advanced flea control and prevention solutions',
+      imageUrl: 'assets/images/flea_control.png',
+      category: 'Health',
+      price: 32.00,
+    ),
+  ];
+
+  static final List<String> categories = [
+    'All',
+    'Dog',
+    'Cat',
+    'Small Animal',
+    'Bird',
+    'Fish',
+    'Accessories',
+  ];
+
+  static final List<Map<String, String>> petTypes = [
+    {'name': 'Dog', 'icon': '🐕'},
+    {'name': 'Cat', 'icon': '🐈'},
+    {'name': 'Bird', 'icon': '🦜'},
+    {'name': 'Fish', 'icon': '🐠'},
+    {'name': 'Small Animal', 'icon': '🐹'},
+  ];
+}
